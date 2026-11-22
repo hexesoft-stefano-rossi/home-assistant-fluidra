@@ -1,6 +1,6 @@
 name: "Hexesoft Fluidra"
 description: "Bridge Fluidra/AstralPool (Modbus TCP) in Home Assistant"
-version: "1.2.0"
+version: "1.2.2"
 slug: "hexesoft_fluidra"
 arch:
   - aarch64
